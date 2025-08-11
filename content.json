@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Promo Makanan",
+        "image": "https:\/\/doku.promo\/bl-themes\/puleka\/img\/promo-foodis.png",
+        "description": "Promo makanan hari ini dari merchant DOKU siap manjain lidah kamu! Nikmati diskon spesial yang sayang banget buat dilewatkan. Promonya update setiap hari. Jangan ditahan-tahan, raih promonya sekarang!",
+        "url": "https:\/\/doku.promo\/topik\/promo-makanan",
+        "utm_source": "instagram",
+        "utm_medium": "instagram_bio",
+        "utm_campaign": "promo_makanan"
+    },
+    {
+        "title": "Top Up Games",
+        "image": "https:\/\/doku.promo\/bl-themes\/puleka\/img\/topup-games.png",
+        "description": "Waktunya upgrade gaya main! Dengan promo top up games, kamu bisa dapetin skin kece dengan lebih hemat.",
+        "url": "https:\/\/doku.promo\/topik\/promo-games",
+        "utm_source": "facebook",
+        "utm_medium": "bio_facebook",
+        "utm_campaign": "promo_games"
+    },
+    {
+        "title": "Promo Liburan Hemat",
+        "image": "https:\/\/doku.promo\/bl-themes\/puleka\/img\/liburan-hemat.png",
+        "description": "Promo liburan spesial buat Sobat DOKU yang butuh healing hemat dan seru. Dari tiket transportasi sampai penginapan, semuanya ada! Jangan sampai ketinggalan!",
+        "url": "https:\/\/doku.promo\/topik\/liburan-hemat",
+        "utm_source": "facebook",
+        "utm_medium": "facebook_bio",
+        "utm_campaign": "promo_liburan_hemat"
+    },
+    {
+        "title": "Lupa ID Pelanggan PLN? Ini Dia 5 Cara Cek ID Pelanggan PLN dengan Mudah",
+        "image": "https:\/\/doku.promo\/bl-content\/uploads\/pages\/47e7df3308769c6b3f4b5df0c59334ad\/LupaIDPelangganPLNIniDia5CaraCekIDPelangganPLNdenganMudah.jpg",
+        "description": "Nomor ID Pelanggan PLN merupakan identitas yang dibutuhkan untuk melakukan pembayaran tagihan listrik maupun melakukan pembelian token listrik prabayar. Maka dari itu, mengetahui nomor ini sangat penting",
+        "url": "https:\/\/doku.promo\/artikel\/cara-cek-id-pelanggan-pln",
+        "utm_source": "socialmedia",
+        "utm_medium": "bio_dokupromo",
+        "utm_campaign": "blog_artikel"
+    }
+]

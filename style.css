@@ -1,0 +1,76 @@
+/* style.css */
+body {
+
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.hero img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+.card {
+  margin-bottom: 1.5rem;
+}
+
+.link-btn {
+  display: block;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.square-image {
+  width: 70px;       /* sesuaikan lebar container */
+  aspect-ratio: 1;   /* buat rasio tinggi:lebar = 1:1 (square) */
+  object-fit: cover; /* crop dan isi area square */
+  border-radius: 0.5rem; /* opsional, kalau mau sudut membulat */
+}
+
+.content-list > a {
+  border-top: 0.5px solid #ddd;
+  padding: 1rem 0;
+  display: block;
+}
+
+.content-list > a:first-child {
+  border-top: none; /* hilangkan garis atas item pertama */
+}
+
+.content-list > a:last-child {
+  border-bottom: none; /* hilangkan garis bawah item terakhir */
+}
+
+/* Jika ingin garis bawah juga, bisa tambah: */
+.content-list > a:not(:last-child) {
+  border-bottom: 0px solid #ddd;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block; /* supaya ukuran wrapper sesuai gambar pertama */
+}
+
+.logo-float {
+  position: absolute;
+  bottom: 0;       /* tepat di bawah gambar pertama */
+  left: 50%;       /* posisikan di tengah horizontal */
+  transform: translate(-50%, 50%); /* geser setengah ke kiri dan turun 50% dari tinggi logo */
+  width: 70px;    /* sesuaikan ukuran logo */
+  z-index: 10;     /* supaya di atas gambar pertama */
+}
+

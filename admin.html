@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Microsite</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container py-4">
+  <h1 class="mb-4">Admin Microsite</h1>
+
+  <!-- Form Konten -->
+  <div class="card mb-4">
+    <div class="card-header">Tambah Konten</div>
+    <div class="card-body">
+      <form id="content-form">
+        <div class="mb-3">
+          <label>Judul</label>
+          <input type="text" class="form-control" name="title" required>
+        </div>
+        <div class="mb-3">
+          <label>Gambar (URL)</label>
+          <input type="text" class="form-control" name="image" required>
+        </div>
+        <div class="mb-3">
+          <label>Deskripsi</label>
+          <textarea class="form-control" name="description" required></textarea>
+        </div>
+        <div class="mb-3">
+          <label>URL</label>
+          <input type="url" class="form-control" name="url" required>
+        </div>
+        <div class="row">
+          <div class="col"><input type="text" class="form-control" name="utm_source" placeholder="UTM Source"></div>
+          <div class="col"><input type="text" class="form-control" name="utm_medium" placeholder="UTM Medium"></div>
+          <div class="col"><input type="text" class="form-control" name="utm_campaign" placeholder="UTM Campaign"></div>
+        </div>
+        <button type="submit" class="btn btn-danger mt-3">Simpan Konten</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Form Link Sosial -->
+  <div class="card mb-4">
+    <div class="card-header">Tambah Link Sosial</div>
+    <div class="card-body">
+      <form id="link-form">
+        <div class="mb-3">
+          <label>Social Media</label>
+          <input type="text" class="form-control" name="name" required>
+        </div>
+        <div class="mb-3">
+          <label>URL</label>
+          <input type="url" class="form-control" name="url" required>
+        </div>
+        <button type="submit" class="btn btn-danger">Simpan Link</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Data Tersimpan -->
+  <div class="row mb-4">
+    <div class="col-md-6">
+      <h4>Daftar Konten</h4>
+      <ul id="content-list-admin" class="list-group col"></ul>
+    </div>
+    <div class="col-md-6">
+      <h4>Daftar Link Sosial</h4>
+      <ul id="links-list-admin" class="list-group"></ul>
+    </div>
+  </div>
+
+
+
+
+  <div class="row">
+    <h4>Statistik Klik Link</h4>
+
+    <div id="total-content-clicks" class="card mb-3 p-3 col-md-3">
+      <h5>Total Content Clicks: <span class="badge bg-primary">0</span></h5>
+    </div>
+
+    <div id="total-link-clicks" class="card mb-3 p-3 col-md-3">
+      <h5>Total Link Clicks: <span class="badge bg-success">0</span></h5>
+    </div>
+
+    <ul id="clicks-list-admin" class="list-group mb-4"></ul>
+  </div>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
